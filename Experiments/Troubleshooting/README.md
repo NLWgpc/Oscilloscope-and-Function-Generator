@@ -18,3 +18,4 @@ https://github.com/user-attachments/assets/2b7c7a68-e649-4ff3-bd7d-e01773eb6037
 
 https://github.com/user-attachments/assets/80a5f126-e1b6-4491-9a04-7ba9044bef7a
 
+<p>It cannot be exactly the same due to noise and sampling rate.</p>
