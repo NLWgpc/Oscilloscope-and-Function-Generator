@@ -1,3 +1,4 @@
+<h2>Issue with Properties of Sine Program</h2>
 <h3>The Signals being Inputted is Reading to be the Same</h3>
 
 https://github.com/user-attachments/assets/29511557-82e6-4954-b2ca-cee5c6acdfe6
