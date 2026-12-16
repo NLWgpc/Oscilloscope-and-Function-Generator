@@ -1,4 +1,4 @@
-<img width="1919" height="908" alt="image" src="https://github.com/user-attachments/assets/4bf4dfdc-4cac-40f8-b0f9-d57cdf79b4fb" />This folder contains the Photos, Videos about how the Function Generator works using a DAQ and different Signal Properties.
+This folder contains the Photos, Videos about how the Function Generator works using a DAQ and different Signal Properties.
 
 <h3>Explanation of how the Function Generator Works with Different Signals: </h3>
 https://youtu.be/7OkGCG1x370?si=pFi1JAgDMz8yi8Fn
